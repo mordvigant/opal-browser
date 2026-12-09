@@ -1,19 +1,38 @@
-# Opal
+<img src="docs/assets/opal-icon.png" width="100" align="left" alt="Opal's icon">
 
-A browser for the Mac, built on WebKit, the engine inside every Mac.
+<h3>Opal</h3>
 
-- **Spaces**, each with its own colour and pinned sites, and its own sign-ins when you want them apart.
-- **The Library**: Archive, History, Downloads, Media, Spaces, link Routing and Settings in one place. Swipe right on your first space to open it.
-- **Tidy** files loose tabs into folders by subject or purpose, and one Undo puts them back.
-- **Small windows** for links opened from other apps, split view, and swipes between spaces that follow your fingers.
-- **Downloads that carry on** after a quit or a dropped connection.
-- **Your history stays on this Mac.** No account to make, and no server of Opal's in between.
+[![Latest release](https://img.shields.io/github/v/release/mordvigant/opal-browser?label=release&labelColor=14121c&color=c7b5f6)](https://github.com/mordvigant/opal-browser/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/mordvigant/opal-browser/total?labelColor=14121c&color=97e2cb)](https://github.com/mordvigant/opal-browser/releases)
+[![macOS 15.4 or later, Apple silicon](https://img.shields.io/badge/macOS-15.4%2B%20%C2%B7%20Apple%20silicon-f4abd2?labelColor=14121c)](#download)
+
+A small, quiet browser for the Mac, built on WebKit.
+
+[Download](https://github.com/mordvigant/opal-browser/releases/latest) · [Release notes](https://github.com/mordvigant/opal-browser/releases) · [Report a bug](https://github.com/mordvigant/opal-browser/issues/new)
+
+<br clear="left">
+
+<img src="docs/assets/opal-window.png" alt="Opal's window: tabs down the left, a product page in the middle, and on the right an agent's chat that is watching the price and will say when it drops under $200.">
+
+Your tabs sit along the top or down the side, and the rest of the window is the page. One field takes addresses, searches, the name of an open tab or anything in the menus.
+
+- Spaces, each with its own colour and pinned sites, and its own sign-ins when you want them kept apart.
+- Peek, Split View, Picture in Picture and kept tabs, as in Arc. Your Arc archive and link rules come over with one import.
+- Tidy sorts open tabs into folders by topic or task, and Undo puts them back.
+- The Library holds your archive, history, downloads and media in one place.
+- An AI agent can work in a tab of its own, on the AI provider you already pay for. Agents never see a private tab.
+- Chrome extensions, with a separate set for each profile.
+- Sync between your Macs through your own iCloud. Passwords, history and chats stay on each Mac.
+
+WebKit, the engine Safari uses, keeps Opal small: 110 MB on disk, against 849 MB for Arc and 1.5 GB for Chrome, measured on one Mac on December 8, 2026. There's no account to make, and Opal has no servers of its own.
 
 ## Download
 
-Get the latest from [Releases](../../releases/latest). Unzip it, move Opal to Applications, and open it.
+Get the latest version from [Releases](https://github.com/mordvigant/opal-browser/releases/latest), unzip it and move Opal to Applications. It needs macOS 15.4 or later on a Mac with Apple silicon. After that, Opal updates itself.
 
-Opal needs macOS 15.4 or later on a Mac with Apple Silicon. It doesn't update itself yet: new versions are posted here.
+## Feedback
+
+Report a bug or ask for something in [Issues](https://github.com/mordvigant/opal-browser/issues).
 
 ## Licence
 
